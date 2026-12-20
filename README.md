@@ -20,18 +20,24 @@ I sit where engineering and hiring meet: I've written code with React.js, Next.j
 
 ## Experience
 
-**Technical Recruitment Specialist** · Palm Outsourcing · *Nov 2026 – Present*  
-Full-cycle technical hiring for UK and European clients · voice AI screening agents · technical assessments & scenario-based interview prep · combined HR + technical interviews
+**Technical Recruitment Specialist** · Palm Outsourcing (London, Remote) · *Nov 2026 – Present*  
+Full-cycle technical hiring for UK and European clients · AI-driven high-volume sourcing · voice AI screening agents on ElevenLabs · technical assessments & scenario-based interview prep · combined HR + technical interviews with live coding · built a multi-agent AI system on Grok Bot that automates the pipeline
 
-**Human Resources Generalist** · Rawa Games (Riyadh) · *May 2024 – Apr 2025, Jul 2026 – Nov 2026*  
-Built and restructured most of the HR department · full-cycle hiring for technical & creative gaming roles · automated recruitment with n8n and leave management with Apps Script
-
-**Job Search Specialist** · Pathrise (California) · *Apr 2024 – Mar 2025*  
-Boolean sourcing, Apollo scraping and Airtable tracking for software engineering candidates
+**Human Resources Generalist** · Rawa Games (Riyadh, Remote) · *Jul 2026 – Nov 2026 (Contract) · May 2024 – Apr 2025 (Full-time)*  
+Built and restructured most of the HR department · full-cycle hiring for technical & creative gaming roles · payroll, personnel, employee relations, onboarding & offboarding · automated recruitment with n8n and leave management with Google Apps Script
 
 **Freelancer** · HR & Software Development · *May 2025 – Jun 2026*
 
-**Roles I've hired for:** Full-Stack (Laravel/React), Frontend (React), Senior Test Automation, Project Manager, UI/UX Designer, Game Concept Artist, and more.
+**Job Search Specialist** · Pathrise (California, Remote) · *Apr 2024 – Mar 2025*  
+Managed ~10 tech job-seekers · Boolean sourcing of ~15 relevant vacancies per client · Apollo scraping and Airtable tracking
+
+**Talent Acquisition Executive** · Aramex (Egypt) · *Feb 2024 – Apr 2024*  
+Full-cycle mass hiring, closing 25–30 candidates in bulk · candidate repository · offer letters & onboarding
+
+**Human Resources Generalist** · WebOps (Egypt) · *Jul 2021 – Oct 2022*  
+Full-cycle tech recruitment plus payroll, personnel, attendance and employee relations · offer letters, contracts, onboarding, offboarding & exit interviews
+
+**Roles I've hired for:** Backend (Ruby on Rails / Node.js / Laravel), Frontend (React), Full-Stack, Mobile (React Native), DevOps, QA & Senior Test Automation, UI/UX Designer, Project Manager, Game Concept Artist, and more.
 
 ---
 
