@@ -20,22 +20,12 @@ I sit where engineering and hiring meet: I've written code with React.js, Next.j
 
 ## Experience
 
-**Technical Recruitment Specialist** · Palm Outsourcing (London, Remote) · *Nov 2026 – Present*  
-Full-cycle technical hiring for UK and European clients · AI-driven high-volume sourcing · voice AI screening agents on ElevenLabs · technical assessments & scenario-based interview prep · combined HR + technical interviews with live coding · built a multi-agent AI system on Grok Bot that automates the pipeline
-
-**Human Resources Generalist** · Rawa Games (Riyadh, Remote) · *Jul 2026 – Nov 2026 (Contract) · May 2024 – Apr 2025 (Full-time)*  
-Built and restructured most of the HR department · full-cycle hiring for technical & creative gaming roles · payroll, personnel, employee relations, onboarding & offboarding · automated recruitment with n8n and leave management with Google Apps Script
-
-**Freelancer** · HR & Software Development · *May 2025 – Jun 2026*
-
-**Job Search Specialist** · Pathrise (California, Remote) · *Apr 2024 – Mar 2025*  
-Managed ~10 tech job-seekers · Boolean sourcing of ~15 relevant vacancies per client · Apollo scraping and Airtable tracking
-
-**Talent Acquisition Executive** · Aramex (Egypt) · *Feb 2024 – Apr 2024*  
-Full-cycle mass hiring, closing 25–30 candidates in bulk · candidate repository · offer letters & onboarding
-
-**Human Resources Generalist** · WebOps (Egypt) · *Jul 2021 – Oct 2022*  
-Full-cycle tech recruitment plus payroll, personnel, attendance and employee relations · offer letters, contracts, onboarding, offboarding & exit interviews
+- **Technical Recruitment Specialist** · Palm Outsourcing (London, Remote) · *Nov 2026 – Present* — Full-cycle technical hiring for UK & European clients, AI-driven sourcing, ElevenLabs voice AI screening agents, technical assessments, and combined HR + technical interviews; built a multi-agent AI system on Grok Bot that automates the pipeline
+- **Human Resources Generalist** · Rawa Games (Riyadh, Remote) · *Jul 2026 – Nov 2026 (Contract) · May 2024 – Apr 2025 (Full-time)* — Built and restructured most of the HR department, led full-cycle hiring for technical & creative gaming roles, and automated recruitment with n8n and leave management with Google Apps Script
+- **Freelancer** · HR & Software Development · *May 2025 – Jun 2026* — Freelance work across HR and software development
+- **Job Search Specialist** · Pathrise (California, Remote) · *Apr 2024 – Mar 2025* — Managed ~10 tech job-seekers, sourcing ~15 relevant vacancies per client with Boolean search, Apollo and Airtable
+- **Talent Acquisition Executive** · Aramex (Egypt) · *Feb 2024 – Apr 2024* — Full-cycle mass hiring, closing 25–30 candidates in bulk, plus offer letters and onboarding
+- **Human Resources Generalist** · WebOps (Egypt) · *Jul 2021 – Oct 2022* — Full-cycle tech recruitment plus payroll, personnel, employee relations, onboarding and offboarding
 
 **Roles I've hired for:** Backend (Ruby on Rails / Node.js / Laravel), Frontend (React), Full-Stack, Mobile (React Native), DevOps, QA & Senior Test Automation, UI/UX Designer, Project Manager, Game Concept Artist, and more.
 
