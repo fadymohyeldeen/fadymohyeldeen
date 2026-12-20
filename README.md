@@ -13,7 +13,7 @@ I sit where engineering and hiring meet: I've written code with React.js, Next.j
 - 🤖 **Multi-agent AI systems** — a Grok Bot multi-agent setup that runs and automates the recruiting pipeline and daily work
 - 📞 **Voice AI screening agents** — built on ElevenLabs to run structured first-round screening calls
 - ⚙️ **Recruiting automations with n8n** — screening, CV review and interview scheduling end to end
-- 📊 **Google Apps Script tools** — leave management (requests & balance calculation), and auto-collecting CVs from Gmail into Drive and Sheets
+- 📊 **Google Apps Script tools** — leave management (requests & balance), and auto-collecting CVs from Gmail into Drive and Sheets
 - 🔎 **AI-powered sourcing** — high-volume sourcing, AI CV screening, interview prep and pipeline tracking with Claude and automated search/data tools
 
 ---
