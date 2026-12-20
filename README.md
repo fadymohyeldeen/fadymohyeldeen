@@ -1,18 +1,50 @@
 # Hey, I'm Fady 👋
 
-A Software Developer, bringing a unique blend of industry experience and hands-on development skills. Equipped with a strong background in the software industry, development lifecycle, agile methodologies, and team dynamics, I've transitioned into Software Development with a focus on building web applications using React.js and Next.js on the frontend, and Node.js and Java Spring Boot on the backend.
+**Technical Recruiter & Talent Acquisition Specialist** with a software development background, building **AI agents and workflow automations** that run faster, sharper hiring pipelines.
+
+I sit where engineering and hiring meet: I've written code with React.js, Next.js, Node.js and Spring Boot, and I put that fluency to work on both sides of hiring — automating repetitive recruiting work with modern AI tools, and evaluating developers directly through combined HR and technical interviews (with short live coding sessions when needed).
+
+📍 Cairo, Egypt · 🌍 Hiring for teams across the UK, Europe, the US, Egypt & Saudi Arabia
 
 ---
 
-## Background
+## What I Build
 
-Before writing code full-time, I spent years in **Technical Talent Acquisition** — sourcing, screening, and placing software engineers across the industry. That gave me an unusual perspective: I understood codebases, tech stacks, and engineering culture before I started contributing to them directly.
-
-I'm not a bootcamp grad who learned in a vacuum. I've been inside the industry, watching how teams work, what good looks like, and what gets shipped. Now I'm on the other side — building.
+- 🤖 **Multi-agent AI systems** — a Grok Bot multi-agent setup that runs and automates the recruiting pipeline and daily work
+- 📞 **Voice AI screening agents** — built on ElevenLabs to run structured first-round screening calls
+- ⚙️ **Recruiting automations with n8n** — screening, CV review and interview scheduling end to end
+- 📊 **Google Apps Script tools** — leave management (requests & balance calculation), and auto-collecting CVs from Gmail into Drive and Sheets
+- 🔎 **AI-powered sourcing** — high-volume sourcing, AI CV screening, interview prep and pipeline tracking with Claude and automated search/data tools
 
 ---
 
-## Stack
+## Experience
+
+**Technical Recruitment Specialist** · Palm Outsourcing · *Nov 2026 – Present*  
+Full-cycle technical hiring for UK and European clients · voice AI screening agents · technical assessments & scenario-based interview prep · combined HR + technical interviews
+
+**Human Resources Generalist** · Rawa Games (Riyadh) · *May 2024 – Apr 2025, Jul 2026 – Nov 2026*  
+Built and restructured most of the HR department · full-cycle hiring for technical & creative gaming roles · automated recruitment with n8n and leave management with Apps Script
+
+**Job Search Specialist** · Pathrise (California) · *Apr 2024 – Mar 2025*  
+Boolean sourcing, Apollo scraping and Airtable tracking for software engineering candidates
+
+**Freelancer** · HR & Software Development · *May 2025 – Jun 2026*
+
+**Roles I've hired for:** Full-Stack (Laravel/React), Frontend (React), Senior Test Automation, Project Manager, UI/UX Designer, Game Concept Artist, and more.
+
+---
+
+## AI & Automation
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)&nbsp;&nbsp;
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)&nbsp;&nbsp;
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)&nbsp;&nbsp;
+![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)&nbsp;&nbsp;
+![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white)&nbsp;&nbsp;
+![Fireflies.ai](https://img.shields.io/badge/Fireflies.ai-6C2BD9?style=for-the-badge&logoColor=white)
+
+## Dev Stack
 
 **Languages**
 
@@ -24,7 +56,7 @@ I'm not a bootcamp grad who learned in a vacuum. I've been inside the industry, 
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)&nbsp;&nbsp;
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)&nbsp;&nbsp;
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)&nbsp;&nbsp;
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 
 **Backend**
 
@@ -33,13 +65,10 @@ I'm not a bootcamp grad who learned in a vacuum. I've been inside the industry, 
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)&nbsp;&nbsp;
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-**Databases**
+**Databases & Tools**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Cloud & DevOps**
-
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;&nbsp;
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;&nbsp;
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;&nbsp;
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -47,6 +76,8 @@ I'm not a bootcamp grad who learned in a vacuum. I've been inside the industry, 
 ---
 
 ## Get In Touch
+
+Hiring developers, looking for your next role, or want to talk AI in recruiting? Reach out.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-FadyMohy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/FadyMohy)&nbsp;&nbsp;&nbsp;
 [![Email](https://img.shields.io/badge/Email-FadyMohy@Zohomail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:FadyMohy@Zohomail.com)
