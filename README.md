@@ -2,7 +2,7 @@
 
 **Technical Recruiter & Talent Acquisition Specialist** with a software development background, building **AI agents and workflow automations** that run faster, sharper hiring pipelines.
 
-I sit where engineering and hiring meet: I've written code with React.js, Next.js, Node.js and Spring Boot, and I put that fluency to work on both sides of hiring — automating repetitive recruiting work with modern AI tools, and evaluating developers directly through combined HR and technical interviews (with short live coding sessions when needed).
+I sit where engineering and hiring meet: I've written code with React.js, Next.js, Node.js and Spring Boot, and I put that fluency to work on both sides of hiring — automating repetitive recruiting work with modern AI tools, and evaluating developers directly through combined HR and technical interviews (with live coding sessions when needed).
 
 📍 Cairo, Egypt · 🌍 Hiring for teams across the UK, Europe, the US, Egypt & Saudi Arabia
 
